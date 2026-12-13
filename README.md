@@ -32,6 +32,18 @@
 
 ---
 
+## 📌 项目速览与维护范围
+
+| 项目 | 说明 |
+| --- | --- |
+| 面向人群 | 数学建模初学者、大学生、自学者及组织入门培训的教师和学生社团 |
+| 教育价值 | 连接数学方法、交互实验、练习与模型检验，帮助学习者理解并解释建模决策 |
+| 维护者 | [@Xiaotian69](https://github.com/Xiaotian69)，项目创建者及主要维护者 |
+| 公开维护范围 | 接收数学勘误、内容反馈、文档与本地运行问题；小范围修复按贡献指南评估 |
+| 版本与许可 | V3.0 初期公开源码快照，后续版本独立开发；当前尚无项目级开源许可证 |
+
+**快速入口：** [在线体验](https://www.modelingbridge.cc) · [英文文档](README.en.md) · [贡献指南](CONTRIBUTING.md) · [问题反馈](https://github.com/Xiaotian69/modelingbridge/issues) · [提交记录](https://github.com/Xiaotian69/modelingbridge/commits/main/)
+
 ## ✨ 为什么做模桥？
 
 很多人第一次接触数学建模，面对的是这样的困境：
