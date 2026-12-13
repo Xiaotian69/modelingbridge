@@ -53,6 +53,6 @@ macOS / Linux 请把 `.venv/Scripts/python.exe` 换成 `.venv/bin/python`。后�
 - 使用自己的 GitHub 账号和关联邮箱提交，不冒用他人身份，不改写已有提交历史。
 - 不自动添加 AI 的 `Co-authored-by`；如使用了 AI 辅助，请在 PR 描述中说明范围。
 - 不提交密钥、个人数据、未经授权的竞赛资料、书籍或论文。后端配置只放本机 `backend/.env`；`VITE_*` 变量会进入浏览器，不能放任何秘密。
-- 仓库目前尚未发布开源许可证，提交前请了解这一点。
+- 程序代码采用 [AGPL-3.0-only](LICENSE)；提交原创代码贡献前，请确保你有权按同一许可证授权贡献，并保留第三方版权及许可声明。具体范围见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
 
 项目创建者与维护者：[@Xiaotian69](https://github.com/Xiaotian69)
