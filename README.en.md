@@ -32,6 +32,18 @@ Learn not only **which model to use**, but **why it fits, how it works, and when
 
 ---
 
+## 📌 Project Overview and Maintenance Scope
+
+| Item | Details |
+| --- | --- |
+| Intended audience | University students, independent learners, educators, and student societies introducing mathematical modeling |
+| Educational value | Connects mathematical methods, interactive experiments, exercises, and validation so learners can understand and explain their modeling decisions |
+| Primary maintainer | [@Xiaotian69](https://github.com/Xiaotian69), project creator and lead |
+| Public maintenance scope | Feedback on mathematical correctness, content, documentation, and local setup is welcome; small fixes are evaluated under the contribution guide |
+| Release and licensing | Early V3.0 public source snapshot; later versions are developed separately. No project-wide open-source license has been published. |
+
+**Quick links:** [Live website](https://www.modelingbridge.cc) · [Chinese README](README.md) · [Contribution guide](CONTRIBUTING.md) · [Report an issue](https://github.com/Xiaotian69/modelingbridge/issues) · [Commit history](https://github.com/Xiaotian69/modelingbridge/commits/main/)
+
 ## ✨ Why ModelingBridge?
 
 A common first encounter with mathematical modeling looks like this:
