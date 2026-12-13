@@ -15,6 +15,7 @@
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
 ![Version](https://img.shields.io/badge/version-v3.0%20public%20snapshot-2563eb)
 ![Status](https://img.shields.io/badge/status-free%20trial-16a34a)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 
 **Created & Led by [@Xiaotian69](https://github.com/Xiaotian69)**
 
@@ -40,7 +41,7 @@
 | 教育价值 | 连接数学方法、交互实验、练习与模型检验，帮助学习者理解并解释建模决策 |
 | 维护者 | [@Xiaotian69](https://github.com/Xiaotian69)，项目创建者及主要维护者 |
 | 公开维护范围 | 接收数学勘误、内容反馈、文档与本地运行问题；小范围修复按贡献指南评估 |
-| 版本与许可 | V3.0 初期公开源码快照，后续版本独立开发；当前尚无项目级开源许可证 |
+| 版本与许可 | V3.0 初期公开源码快照，后续版本独立开发；原创程序代码采用 AGPL-3.0-only |
 
 **快速入口：** [在线体验](https://www.modelingbridge.cc) · [英文文档](README.en.md) · [贡献指南](CONTRIBUTING.md) · [问题反馈](https://github.com/Xiaotian69/modelingbridge/issues) · [提交记录](https://github.com/Xiaotian69/modelingbridge/commits/main/)
 
@@ -314,7 +315,7 @@ npm run build
 
 ## 📜 许可、内容与学术诚信
 
-**公开可见 ≠ 已授予开源许可证。** 仓库目前没有适用于整个项目的正式 `LICENSE` 文件，因此在负责人明确选择并发布许可证之前，不将代码宣传为已采用 MIT 或其他开源许可。第三方内容、图片、赛事材料与论文的权利仍属于各自权利人。
+本仓库 V3.0 公开快照中的原创程序代码采用 **[GNU AGPL-3.0-only](LICENSE)** 许可。独立品牌素材、教学资料及第三方内容不因公开而自动获得相同授权；具体范围见 [许可与第三方权利说明](LICENSE-SCOPE.md)。后续独立开发的私有版本不包含在本次发布中；对受 AGPL 覆盖的软件的使用、修改、分发与网络部署仍须遵守其适用条款。
 
 模桥是教育与练习工具，不提供代写、代赛或奖项保证。课程和案例应作为学习参考；用户需独立核验数据来源、数学推导、模型假设、代码、引用与最终结论，并遵守所在学校和比赛的 AI 使用规则。
 
