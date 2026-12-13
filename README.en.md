@@ -15,6 +15,7 @@ Learn not only **which model to use**, but **why it fits, how it works, and when
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
 ![Version](https://img.shields.io/badge/version-v3.0%20public%20snapshot-2563eb)
 ![Status](https://img.shields.io/badge/status-free%20trial-16a34a)
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 
 **Created & Led by [@Xiaotian69](https://github.com/Xiaotian69)**
 
@@ -40,7 +41,7 @@ Learn not only **which model to use**, but **why it fits, how it works, and when
 | Educational value | Connects mathematical methods, interactive experiments, exercises, and validation so learners can understand and explain their modeling decisions |
 | Primary maintainer | [@Xiaotian69](https://github.com/Xiaotian69), project creator and lead |
 | Public maintenance scope | Feedback on mathematical correctness, content, documentation, and local setup is welcome; small fixes are evaluated under the contribution guide |
-| Release and licensing | Early V3.0 public source snapshot; later versions are developed separately. No project-wide open-source license has been published. |
+| Release and licensing | Early V3.0 public source snapshot; later versions are developed separately. Original software code is licensed under AGPL-3.0-only. |
 
 **Quick links:** [Live website](https://www.modelingbridge.cc) · [Chinese README](README.md) · [Contribution guide](CONTRIBUTING.md) · [Report an issue](https://github.com/Xiaotian69/modelingbridge/issues) · [Commit history](https://github.com/Xiaotian69/modelingbridge/commits/main/)
 
@@ -305,7 +306,7 @@ Genuine human collaboration and contributions remain credited in the appropriate
 
 ## 📜 Licensing, Content Rights & Academic Integrity
 
-**Publicly visible does not mean open-source licensed.** This repository does not currently contain a project-wide `LICENSE` file. Until the maintainer publishes one, this README does not claim an MIT or other open-source license. Original content and third-party materials may be subject to different rights.
+The original software code in this public V3.0 snapshot is licensed under **[GNU AGPL-3.0-only](LICENSE)**. Separately identifiable branding, teaching materials and third-party content may be subject to different rights; see [licensing scope and third-party rights](LICENSE-SCOPE.md). Subsequent privately developed releases are not included in this publication; use, modification, distribution and network deployment of AGPL-covered software remain subject to the applicable license terms.
 
 ModelingBridge is an educational tool, not a ghostwriting, contest-submission, or award-guarantee service. Learners remain responsible for the provenance of data, mathematical reasoning, code, citations, and final results, and for complying with their school and competition rules on AI use.
 
